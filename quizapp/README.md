@@ -2,6 +2,12 @@
 
 A new Flutter project.
 
+## Screenshots
+
+| Home | Question | Results |
+| :---: | :---: | :---: |
+| <img src="screenshots/home.png" width="240" alt="Home screen with the Start Quiz button"> | <img src="screenshots/question.png" width="240" alt="Quiz question with four answer buttons"> | <img src="screenshots/results.png" width="240" alt="Results screen with the score and a review of each answer"> |
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
