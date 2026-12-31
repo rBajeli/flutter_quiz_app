@@ -1,0 +1,8 @@
+.DS_Store
+
+# AI-DLC local session files
+**/aidlc/.aidlc-sessions/
+**/aidlc/.aidlc-clone-id
+**/aidlc/active-space
+**/aidlc/spaces/*/intents/active-intent
+**/aidlc/spaces/*/intents/.aidlc-*
